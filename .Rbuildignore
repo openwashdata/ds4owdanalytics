@@ -10,3 +10,5 @@
 ^data/metadata$
 ^_brand\.yml$
 ^logos$
+^CITATION\.cff$
+^\.zenodo\.json$

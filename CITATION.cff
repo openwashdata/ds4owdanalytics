@@ -1,11 +1,11 @@
-# --------------------------------------------
-# CITATION file created with {cffr} R package
+# ------------------------------------------------
+# CITATION.cff file created with {cffr} R package
 # See also: https://docs.ropensci.org/cffr/
-# --------------------------------------------
+# ------------------------------------------------
  
 cff-version: 1.2.0
 message: 'To cite package "ds4owdanalytics" in publications use:'
-type: software
+type: dataset
 license: CC-BY-4.0
 title: 'ds4owdanalytics: DS4OWD Analytics'
 version: 0.1.0
@@ -25,4 +25,10 @@ contact:
   given-names: Yash
   email: ydubey@ethz.ch
   orcid: https://orcid.org/0009-0001-2849-970X
+keywords:
+- open data
+- washdata
+- data science education
+- course evaluation
+- website analytics
 
